@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "782801639544",
+    "project_id": "findme-78b49",
+    "storage_bucket": "findme-78b49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:782801639544:android:436e300ac6577de9cb358d",
+        "android_client_info": {
+          "package_name": "com.example.findme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfqKc4ze42AjbXn8qynbzdrpngu_5Ykz8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
